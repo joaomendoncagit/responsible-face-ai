@@ -1,0 +1,36 @@
+
+Pair 0
+Ground Truth: 1
+forehead: 0.1507
+left_eye: 0.1241
+nose: 0.0069
+mouth: 0.0058
+right_eye: 0.0000
+
+
+Pair 1
+Ground Truth: 1
+left_eye: 0.1656
+forehead: 0.0703
+nose: 0.0059
+mouth: 0.0050
+right_eye: 0.0000
+
+
+Pair 2
+Ground Truth: 1
+left_eye: 0.2616
+forehead: 0.1224
+nose: 0.0087
+right_eye: 0.0000
+mouth: -0.0010
+
+
+Pair 3
+Ground Truth: 1
+left_eye: 0.0717
+nose: 0.0519
+forehead: 0.0411
+mouth: 0.0057
+right_eye: 0.0000
+

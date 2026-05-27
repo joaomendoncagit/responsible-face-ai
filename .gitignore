@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+
+outputs/
+!outputs/
+!outputs/pair_visualization/
+
+.DS_Store
+.vscode/
+.idea/

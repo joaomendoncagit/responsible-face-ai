@@ -1,0 +1,14 @@
+numpy
+pandas
+matplotlib
+opencv-python
+scikit-learn
+mediapipe==0.10.14
+tqdm
+pytest
+torch
+torchvision
+facenet-pytorch
+lime
+scikit-image
+pillow

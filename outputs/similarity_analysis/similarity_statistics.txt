@@ -1,0 +1,8 @@
+Similarity Statistics
+---------------------
+
+Same-person mean similarity : 0.7504
+Same-person std similarity  : 0.1252
+
+Different-person mean similarity : 0.0339
+Different-person std similarity  : 0.1612
